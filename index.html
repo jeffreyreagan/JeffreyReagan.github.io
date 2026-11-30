@@ -1,89 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeff1163's webpage</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101514">
+  <meta name="description" content="Jeffrey Reagan is an automation engineer and machine builder in Tampa, Florida. Explore his work in Siemens controls, WinCC Unified, machine vision, motion, and hands-on prototyping.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jeffrey Reagan — Engineer. Builder. Problem solver.">
+  <meta property="og:description" content="Industrial automation, thoughtful interfaces, and ideas made physical. Selected engineering work and builds by Jeffrey Reagan.">
+  <meta property="og:url" content="https://jeffreyreagan.github.io/">
+  <meta property="og:image" content="https://jeffreyreagan.github.io/assets/capper-assembly.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://jeffreyreagan.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="assets/capper-assembly.png">
+  <script src="app.js" defer></script>
+  <title>Jeffrey Reagan — Automation Engineer & Machine Builder</title>
 </head>
-<body>    
-    <header>
-        <div class="nav-home">
-            <nav>
-                <button class="navbar-toggler" onclick="toggleNavbar()">☰</button>
-                <div class="navbar-nav">
-                    <ol class="navbar-nav1">
-                        <li><a href="page_2.html" style="text-decoration:none">PLC/HMI/SCADA programming and design</a></li>
-                        <li><a href="page_3.html" style="text-decoration:none">Python web development</a></li>
-                        <li><a href="page_4.html" style="text-decoration:none">News in Automation</a></li>
-                        <li><a href="page_5.html" style="text-decoration:none">Robotics</a></li>
-                        <li><a href="page_6.html" style="text-decoration:none">Hobbies</a></li>
-                        <li><a href="page_7.html" style="text-decoration:none">Contact Me</a></li>
-                    </ol>
-                </div>
-            </nav>
-        </div>
-    </header>
-    </div>
-    <div class="welcome">
-    
-        <div id="popup">
-            <div id="content"></div>
-          </div>
-        <img id="computer"src="/static/images/computer.jpg" width="50" height="50"/><img id="envelope1" src='/static/images/envelope1.jpg' alt="envelope1" width="50" height="50"><img id="raspi" src="/static/images/raspi.jpg" width="100" height="100"/>
-        </div>
-    
-    <h2 class="ips"> 
-        <p id="clientip">Your IP Address: {{ visitor_ip }}</p>
-
-        <p id="serverip"></p>
-        
-    </h2>
-    <div id="bigwelcome">
-        <img id="deco" src="/static/images/deco.jpg" width="300" height="300"> 
-        <p>Hello World! I'm Jeffrey Reagan, and I'm thrilled to welcome you to my digital space where I share my experience and knowledge in industrial automation, web development, programming, robotics, as well as my hobbies.
-        </p>
-        <p>Since learning about industrial automation at Alfred State in 2019 and starting my career in industrial automation in 2021 at a state of the art beverage package manufacure, I haven't lost the captivating feeling of the technology avaliable to us today. Programmable Logic Controllers and MANY other breakthrough technologies have allowes us to optimize efficiency and productivity .</p>
-        <p>
-            In addition to my passion for industrial automation, I'm equally enthusiastic about programming and web development. The ever-evolving landscape of the internet offers endless possibilities for problem-solving, and I'm constantly exploring new technologies and techniques to add to my toolbelt.</p>
-        <p>Through this website, I aim to share my insights, experiences, and projects with you. Whether you're a fellow enthusiast, a curious learner, or someone seeking solutions for your industrial automation questions, I invite you to contact me on this page.</p>
-        <p>So, take a moment to browse through the pages, explore the resources, and feel free to reach out if you have any questions or would like to collaborate on a project. Together, let's push the boundaries of innovation and make a meaningful impact in the world of technology.</p>
-        <p>Thanks for reading,
-           Jeffrey Reagan</p>
-    </div>
-    <div class="timeandtemp">
-    <p>Current Time: <span id="time"></span></p>
-    <p>Internal Temperature: <span id="temperature"></span></p>
-
-    <!-- Link to your JavaScript file -->
-    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
-    <p><strong>You have accessed the network. Please be aware current development in progress.</strong></p>
-</body>   
- <!-- templates/index.html -->
-<heading>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Random Image Generator</title>
-</heading>
 <body>
-    <button id="generateButton">Generate Random Image</button>
-    <img id="randomImage" alt="Random Image">
-    
-    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <div class="nav-wrap">
+      <a href="#top" class="brand" aria-label="Jeffrey Reagan, home"><span class="brand-mark" aria-hidden="true">JR<span>.</span></span><span class="brand-name">JEFFREY<br>REAGAN</span></a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">+</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a><a href="#about">The engineer</a><a href="#workshop">The workshop</a><a class="nav-contact" href="https://github.com/jeffreyreagan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-cross" aria-hidden="true">+</span> AUTOMATION ENGINEER & MAKER</p>
+        <h1 id="hero-title">Ideas<br>become<br><em>machines.</em></h1>
+        <p class="hero-intro">I’m Jeff Reagan. I bring controls, machines, and interfaces together to make complex things work.</p>
+        <div class="hero-actions"><a class="button button-lime" href="#work">Explore the work</a><a class="text-link" href="#about">Meet the engineer</a></div>
+        <div class="hero-location"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> TAMPA BAY, FLORIDA <span class="location-rule"></span> BUILT WITH CURIOSITY</div>
+      </div>
+      <div class="hero-visual">
+        <div class="drawing-header"><span><span class="drawing-cross" aria-hidden="true">+</span> ON THE DRAWING BOARD</span><span class="drawing-state">PROTOTYPE</span></div>
+        <div class="hero-image-wrap">
+          <span class="drawing-axis axis-top" aria-hidden="true"></span><span class="drawing-axis axis-left" aria-hidden="true"></span>
+          <button class="hero-open" id="hero-open" type="button" aria-label="Enlarge the current capping machine image"><img id="hero-image" src="assets/capper-assembly.png" alt="Jeffrey’s capping machine CAD assembly with an extrusion frame, conveyor, bottle starwheel, overhead carriage, and cap feeder" width="1105" height="792" fetchpriority="high"><span class="enlarge-symbol" aria-hidden="true">+</span></button>
+          <span class="drawing-corner corner-one" aria-hidden="true"></span><span class="drawing-corner corner-two" aria-hidden="true"></span>
+        </div>
+        <div class="drawing-footer"><div><span class="micro" id="hero-label">CAPPING MACHINE / CAD ASSEMBLY</span><p id="hero-caption">From the first sketch to moving hardware.</p></div><span class="drawing-monogram" aria-hidden="true">JR</span></div>
+        <div class="view-switch" aria-label="Explore the capping machine"><button type="button" data-hero-view="assembly" aria-pressed="true">The machine</button><button type="button" data-hero-view="mechanism" aria-pressed="false">The mechanism</button><button type="button" data-hero-view="build" aria-pressed="false">The build</button></div>
+      </div>
+    </section>
+    <div class="discipline-strip"><div class="section-wrap"><span>CONTROLS</span><i aria-hidden="true">✳</i><span>MOTION</span><i aria-hidden="true">✳</i><span>HMI / SCADA</span><i aria-hidden="true">✳</i><span>MACHINE VISION</span><i aria-hidden="true">✳</i><span>MECHANICAL DESIGN</span></div></div>
 
-    <h1>Test for page 2 Button</h1>
-    <button id="page_2_button" onclick="changePage_2()"> Go to Page 2 </button>
-    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2 id="work-title">From the screen<br>to the <em>shop floor.</em></h2></div><p class="section-lead">The projects I’m building, the tools I’m refining, and the systems I’m making easier to understand.</p></div>
+      <article class="featured-project">
+        <div class="featured-image"><button type="button" data-lightbox data-image="assets/capper-front.png" data-caption="Capping machine — front CAD view of bottle handling, filling, capping, and the planned control panel." data-gallery="capper" aria-label="Enlarge capping machine front CAD view"><img src="assets/capper-front.png" alt="Front CAD view of the capping machine with bottle conveyor, overhead capping head, and controls under the frame" width="1122" height="750" loading="lazy"><span class="image-tag">DESIGNED IN FUSION 360</span><span class="enlarge-symbol" aria-hidden="true">+</span></button></div>
+        <div class="featured-copy"><p class="project-kicker">FEATURED BUILD <span class="project-status">IN DEVELOPMENT</span></p><h3>The capping<br>machine lab.</h3><p>A complete machine is a conversation between mechanics, motion, and controls. This is where I’m bringing those disciplines together.</p><p>A custom bottle-handling and capping demonstrator, developed from CAD through printed mechanisms and physical assembly. The capping head is taking shape on the bench; the complete line continues to evolve.</p><div class="tags"><span>Machine design</span><span>Motion control</span><span>3D printing</span></div><button class="button button-outline" data-project="capper" type="button">Inside the project</button></div>
+      </article>
+      <div class="build-sequence" aria-label="Capping machine design and physical build gallery">
+        <button class="sequence-item" type="button" data-lightbox data-image="assets/capper-mechanism.png" data-caption="The mechanism in CAD — telescoping capping head and bottle clamp." data-gallery="capper"><div class="sequence-image cad-image"><img src="assets/capper-mechanism.png" alt="CAD detail of the capping head, internal spring, guide rods, and bottle clamp" width="935" height="835" loading="lazy"><span aria-hidden="true">+</span></div><span class="sequence-caption"><strong>Design the mechanism.</strong><span>CAD / assembly detail</span></span></button>
+        <button class="sequence-item" type="button" data-lightbox data-image="assets/capper-retracted.jpeg" data-caption="The physical prototype — printed housings, bearings, guide rods, and the head in its retracted position." data-gallery="capper"><div class="sequence-image"><img src="assets/capper-retracted.jpeg" alt="The real printed capping-head prototype on Jeffrey’s workbench in its retracted position" width="1152" height="1536" loading="lazy"><span aria-hidden="true">+</span></div><span class="sequence-caption"><strong>Make it physical.</strong><span>Printed parts / bench assembly</span></span></button>
+        <button class="sequence-item" type="button" data-lightbox data-image="assets/capper-built.jpeg" data-caption="Mechanical iteration — the assembled capping-head prototype with the telescoping mechanism extended." data-gallery="capper"><div class="sequence-image"><img src="assets/capper-built.jpeg" alt="The assembled physical capping-head prototype with its telescoping mechanism extended" width="1152" height="1536" loading="lazy"><span aria-hidden="true">+</span></div><span class="sequence-caption"><strong>Test. Learn. Refine.</strong><span>Telescoping head / work in progress</span></span></button>
+      </div>
+      <div class="projects-toolbar"><h3>More from the workbench</h3><div class="project-filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All work</button><button type="button" data-filter="automation" aria-pressed="false">Automation</button><button type="button" data-filter="machines" aria-pressed="false">Hardware</button></div></div>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-category="automation"><button class="project-card-image screen-image" data-project="unified" type="button" aria-label="Explore the WinCC Unified toolbox project"><img src="assets/unified-toolbox.png" alt="Jeffrey’s WinCC Unified toolbox home screen, organizing machine operation, recipes, alarms, documentation, and diagnostics" width="786" height="372" loading="lazy"><span class="image-label">OPERATOR EXPERIENCE</span><span class="card-open" aria-hidden="true">+</span></button><div class="card-heading"><h3><button type="button" data-project="unified">A better window into the machine.</button></h3><span class="micro">HMI / SCADA</span></div><p>A reusable WinCC Unified toolbox that brings machine functions, diagnostics, and custom controls into a thoughtful operator experience.</p><div class="tags"><span>WinCC Unified</span><span>Custom controls</span><span>Interface design</span></div></article>
+        <article class="project-card" data-category="automation"><button class="project-card-image screen-image vision-image" data-project="vision" type="button" aria-label="Explore the VisionEdge industrial AI project"><img src="assets/vision-inspection.png" alt="VisionEdge Industrial AI prototype showing a detected bottle cap within an industrial touch-screen interface" width="709" height="460" loading="lazy"><span class="image-label">VISIONEDGE INDUSTRIAL AI</span><span class="card-open" aria-hidden="true">+</span></button><div class="card-heading"><h3><button type="button" data-project="vision">Giving machines another way to see.</button></h3><span class="micro">MACHINE VISION</span></div><p>Exploring the connection between visual inspection and industrial interfaces, with a working camera inference prototype inside an HMI.</p><div class="tags"><span>Computer vision</span><span>Industrial AI</span><span>HMI integration</span></div></article>
+        <article class="project-card" data-category="machines"><button class="project-card-image cnc-image" data-project="cnc" type="button" aria-label="Explore the custom CNC router build"><img src="assets/cnc-build.jpeg" alt="Jeffrey’s custom CNC router base under assembly, showing extrusion, linear rails, screw drives, and stepper motors" width="1152" height="1536" loading="lazy"><span class="image-label">PERSONAL WORKSHOP BUILD</span><span class="card-open" aria-hidden="true">+</span></button><div class="card-heading"><h3><button type="button" data-project="cnc">Building the tools to build more.</button></h3><span class="micro">CNC / FABRICATION</span></div><p>A custom CNC router taking shape one subsystem at a time. Structural design, motion hardware, and controls meet in a long-running personal build.</p><div class="tags"><span>Linear motion</span><span>FluidNC</span><span>Fabrication</span></div></article>
+        <article class="project-card" data-category="machines"><button class="project-card-image kit-image" data-project="lab" type="button" aria-label="Explore the portable engineering test setup"><img src="assets/portable-lab.png" alt="Portable engineering case containing an industrial display, controls, wiring, and test hardware" width="650" height="531" loading="lazy"><span class="image-label">HANDS-ON ENGINEERING</span><span class="card-open" aria-hidden="true">+</span></button><div class="card-heading"><h3><button type="button" data-project="lab">The lab, ready to go.</button></h3><span class="micro">CONTROLS / TESTING</span></div><p>Bringing industrial hardware into a portable setup for testing, developing, and demonstrating how the pieces work together.</p><div class="tags"><span>Industrial controls</span><span>Integration</span><span>Prototyping</span></div></article>
+      </div>
+    </section>
 
-    <button id="page_3_button" onclick="changePage_3()"> Go to Page 3</button>
-    <script>src="{{ url_for('static', filename='js/main.js') }}"</script>
+    <section class="about-section" id="about" aria-labelledby="about-title"><div class="section-wrap about-grid">
+      <div class="about-identity"><p class="eyebrow">THE ENGINEER</p><div class="portrait-wrap"><div class="monogram-portrait" role="img" aria-label="JR monogram for Jeffrey Reagan"><span>JR<span>.</span></span><small>ENGINEER & MAKER</small></div><span class="portrait-cross" aria-hidden="true">+</span></div><h2>Jeffrey Reagan<span>Engineer. Builder.<br>Problem solver.</span></h2><p class="identity-detail">Applications Engineer · AWC Inc.<br>Tampa Bay, Florida</p><a class="text-link" href="#work">Explore the projects</a></div>
+      <div class="about-story"><h2 id="about-title">Built on the<br><em>plant floor.</em></h2><p class="large-copy">My route into engineering started with the equipment itself.</p><p>From industrial electrical work to OEM controls, commissioning, and applications engineering, I’ve followed the same curiosity: understand the whole system, then make it better.</p><p>I’m at my best where disciplines meet. A mechanism needs good control. A control system needs a clear interface. And the people using it need to know what’s happening and why.</p><p>That perspective drives my work in manufacturing modernization, systems architecture, and technical leadership—and follows me straight into the workshop.</p><div class="career-path" aria-label="Career progression"><span>Industrial electrical</span><span>OEM controls</span><span>Process controls</span><span>Applications engineering</span></div><div class="expertise"><div><h3>Controls & integration</h3><p>Siemens PLCs · TIA Portal · Commissioning · Industrial networking · Troubleshooting</p></div><div><h3>Interfaces & information</h3><p>WinCC Unified · WinCC Classic · Custom controls · SCADA · Production visibility</p></div><div><h3>Motion & mechanisms</h3><p>Servo systems · Fusion 360 · Machine design · 3D printing · CNC</p></div></div></div>
+    </div></section>
 
-    <button id="codeacademy_projects_button" onclick="change_Codeacademy_projects()"> Go to Codeacademy Projects</button>
-    <script>src="{{ url_for('static', filename='js/main.js') }}"</script>
+    <section class="workshop-section section-wrap" id="workshop" aria-labelledby="workshop-title">
+      <div class="section-heading"><div><p class="eyebrow">OFF THE CLOCK, STILL BUILDING</p><h2 id="workshop-title">Curiosity doesn’t<br><em>clock out.</em></h2></div><p class="section-lead">A new mechanism. A better way to make a part. An idea that needs to exist outside a screen.</p></div>
+      <div class="workshop-layout"><button class="workshop-photo" type="button" data-lightbox data-image="assets/workshop-enclosure.jpeg" data-caption="Personal workshop — building the enclosure and work area for the CNC project." data-gallery="workshop" aria-label="Enlarge the workshop enclosure build photo"><img src="assets/workshop-enclosure.jpeg" alt="Aluminum extrusion enclosure and work surface under construction in Jeffrey’s workshop" width="1152" height="1536" loading="lazy"><span class="image-label">IN THE WORKSHOP / BUILD IN PROGRESS</span><span class="enlarge-symbol" aria-hidden="true">+</span></button><div class="interest-list"><article><span class="interest-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 11 20 4l13 7v17l-13 8-13-8Zm0 0 13 8 13-8M20 19v17"/><path d="m13.5 7.5 13 8v8"/></svg></span><div><h3>Design. Print. Repeat.</h3><p>Functional parts, custom mechanisms, and the satisfaction of holding something that started as a sketch.</p></div></article><article><span class="interest-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 31V10h26v21M4 31h32M7 14h26M13 14v10h14V14M20 24v6"/><circle cx="20" cy="10" r="2"/></svg></span><div><h3>Make the workshop better.</h3><p>CNC, fabrication, fixtures, and tools. Building the capability to bring the next idea to life.</p></div></article><article><span class="interest-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="11" y="11" width="18" height="18" rx="2"/><path d="M16 11V5m8 6V5m-8 24v6m8-6v6M11 16H5m6 8H5m24-8h6m-6 8h6"/><circle cx="20" cy="20" r="4"/></svg></span><div><h3>Explore what comes next.</h3><p>Industrial AI, machine vision, simulation, and new ways to connect software with the physical world.</p></div></article></div></div>
+    </section>
 
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="section-wrap"><div class="contact-top"><p class="eyebrow">THE NEXT IDEA IS ALREADY TAKING SHAPE.</p><span aria-hidden="true">✳</span></div><h2 id="contact-title">Always building.<br><em>Always curious.</em></h2><div class="contact-bottom"><p>More experiments, more tools, more things to figure out.<br>Explore the code and projects on GitHub.</p><div class="contact-actions"><a class="button button-dark" href="https://github.com/jeffreyreagan" target="_blank" rel="noopener noreferrer">Explore my GitHub</a><a class="text-link github-source-link" href="https://github.com/jeffreyreagan/JeffreyReagan.github.io" target="_blank" rel="noopener noreferrer">View this site’s source</a></div></div></div></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="footer-name" href="#top">JEFFREY REAGAN<span>ENGINEERING / MAKING / EXPLORING</span></a><div class="footer-links"><a href="https://github.com/jeffreyreagan" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#work">Selected work</a><a href="#top">Back to top</a></div><p>© <span id="year">2026</span> Jeffrey Reagan</p></footer>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-dialog-title"><button class="dialog-close" type="button" data-close-dialog>Close <span aria-hidden="true">×</span></button><div id="project-dialog-content"></div></dialog>
+  <dialog id="image-dialog" class="image-dialog" aria-label="Project image viewer"><button class="dialog-close" type="button" data-close-dialog>Close <span aria-hidden="true">×</span></button><div class="lightbox-image-wrap"><img id="lightbox-image" alt=""></div><div class="lightbox-footer"><p id="lightbox-caption"></p><div class="lightbox-navigation"><button id="lightbox-prev" type="button" aria-label="Previous image">Previous</button><span id="lightbox-count"></span><button id="lightbox-next" type="button" aria-label="Next image">Next</button></div></div></dialog>
+
+  <template id="project-capper"><div class="project-detail"><p class="eyebrow">MACHINE DESIGN / ACTIVE PROTOTYPE</p><h2 id="project-dialog-title">The capping machine lab.</h2><p class="detail-intro">An automation demonstrator where every mechanical decision becomes a controls problem—and every controls idea has to work in the real world.</p><img class="detail-wide cad-image" src="assets/capper-assembly.png" alt="Capping machine CAD assembly"><div class="detail-columns"><div><h3>The idea</h3><p>Build a compact bottle-handling, filling, and capping machine that brings together motion control, a useful operator interface, and custom mechanical design.</p><h3>What I’m developing</h3><ul><li>Starwheel bottle handling and infeed control.</li><li>A telescoping capping-head mechanism with printed housings, bearings, and spring elements.</li><li>A flying carriage concept, bottle clamp, and cap-feeding system.</li><li>The frame, mounts, and supporting hardware that make the assembly possible.</li></ul></div><div><h3>From CAD to the bench</h3><p>The capping-head prototype has been physically assembled and its mechanical movement tested. The complete machine remains in development, with feeding, clamping, and integration work continuing.</p><p>The gallery shows actual CAD views and build photographs from different stages of the project.</p><div class="tags"><span>Fusion 360</span><span>Motion</span><span>3D printing</span><span>Mechanical prototyping</span></div></div></div><div class="detail-photo-pair"><figure><img src="assets/capper-retracted.jpeg" alt="Physical capping-head prototype retracted"><figcaption>Printed assembly / retracted position</figcaption></figure><figure><img src="assets/capper-built.jpeg" alt="Physical capping-head prototype extended"><figcaption>Same mechanism / extended position</figcaption></figure></div></div></template>
+  <template id="project-unified"><div class="project-detail"><p class="eyebrow">OPERATOR INTERFACES / BUILT & EVOLVING</p><h2 id="project-dialog-title">The WinCC Unified toolbox.</h2><p class="detail-intro">Industrial interfaces should make the machine understandable. This toolbox turns recurring engineering needs into reusable operator experiences.</p><img class="detail-wide" src="assets/unified-toolbox.png" alt="WinCC Unified toolbox home screen"><div class="detail-columns"><div><h3>The work</h3><p>A growing collection of WinCC Unified components, custom controls, and navigation patterns for machine operation and diagnostics.</p><ul><li>Machine functions organized into a coherent interface.</li><li>Custom alarm experiences with images and checklists.</li><li>Interactive media and visualization controls.</li><li>Reusable patterns for future engineering work.</li></ul></div><div><h3>The direction</h3><p>Continue developing the toolbox into a broader PC-based Unified environment, with richer production visibility and information workflows.</p><p>The photo shows the toolbox’s existing interface. The PC-based expansion is a development direction.</p><div class="tags"><span>WinCC Unified</span><span>Custom controls</span><span>HMI design</span></div></div></div></div></template>
+  <template id="project-vision"><div class="project-detail"><p class="eyebrow">VISIONEDGE INDUSTRIAL AI / PROTOTYPE</p><h2 id="project-dialog-title">Machine vision, in the operator’s world.</h2><p class="detail-intro">A practical exploration of how camera inference can fit into an industrial interface.</p><img class="detail-wide" src="assets/vision-inspection.png" alt="Actual VisionEdge prototype identifying a bottle cap in a camera view"><div class="detail-columns"><div><h3>The prototype</h3><p>The interface brings the camera image, detection overlay, source selection, and controls into the HMI environment. The example shown identifies a bottle cap.</p><p>My interest is the complete experience: getting information from an image and putting that information where an operator can use it.</p></div><div><h3>The next questions</h3><p>How should inspection results be presented? How do you make setup understandable? How does the vision system fit with the machine’s existing controls?</p><p>This is prototype work; the displayed camera readings are from a specific demonstration.</p><div class="tags"><span>Computer vision</span><span>Industrial AI</span><span>HMI integration</span></div></div></div></div></template>
+  <template id="project-cnc"><div class="project-detail"><p class="eyebrow">PERSONAL BUILD / IN PROGRESS</p><h2 id="project-dialog-title">A workshop that can make more.</h2><p class="detail-intro">A custom CNC router project combining structural design, motion hardware, controls, and the practical work of building a machine.</p><div class="detail-photo-pair"><figure><img src="assets/cnc-build.jpeg" alt="CNC base with linear rails, screw drives, and stepper motors under assembly"><figcaption>Frame and motion hardware / October 2026</figcaption></figure><figure><img src="assets/workshop-enclosure.jpeg" alt="CNC enclosure and workshop construction"><figcaption>Enclosure and workshop progress / November 2026</figcaption></figure></div><div class="detail-columns"><div><h3>The build</h3><p>Extrusion, linear rails, screw drives, motors, and a growing work area. Each stage adds another part of the capability to make useful components in my own workshop.</p></div><div><h3>Why it matters to me</h3><p>I enjoy developing the tools as much as using them. This project started before the capping machine and continues alongside it, opening up more possibilities for future mechanical work.</p><div class="tags"><span>CNC</span><span>FluidNC</span><span>Linear motion</span><span>Fabrication</span></div></div></div></div></template>
+  <template id="project-lab"><div class="project-detail"><p class="eyebrow">HARDWARE / DEVELOPMENT & TESTING</p><h2 id="project-dialog-title">A portable engineering lab.</h2><p class="detail-intro">A hands-on place to develop an idea, connect the hardware, and see how it behaves.</p><img class="detail-wide" src="assets/portable-lab.png" alt="Portable engineering case with industrial display and control hardware"><div class="detail-columns"><div><h3>The setup</h3><p>A portable case brings an industrial display, controls, and test hardware into one physical setup. It makes the interaction between interface design and real equipment tangible.</p></div><div><h3>The approach</h3><p>Build, connect, observe, and refine. I like tools that shorten the distance between a new idea and a useful demonstration.</p><div class="tags"><span>Industrial hardware</span><span>Controls</span><span>Testing</span></div></div></div></div></template>
 </body>
-</div>
-</div>
 </html>
-
